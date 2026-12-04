@@ -1,4 +1,4 @@
-# prz-skills
+<p><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.svg"><img src=".github/assets/header-light.svg" width="100%" alt="Aitor Pérez — prz-skills · Agent Skills · Claude Code · Cursor"></picture></p>
 
 A personal collection of AI agent skills, written in the open
 [Agent Skills](https://agentskills.io) format. Each skill is a folder with a
