@@ -13,8 +13,8 @@ to the code.
 
 - Style guide: `.prz/doc-style.md` in the target project (repo-level, shared by
   all features).
-- Conversation and generated markdown are in English. Documentation itself
-  follows the language set in the style guide.
+- Talk to the user in the language they write in. Generated markdown is in
+  English. Documentation itself follows the language set in the style guide.
 
 ## Workflow
 
