@@ -12,12 +12,18 @@ Decide whether an implementation is ready, and prove it.
 
 - Inputs: `.prz/<slug>/plan.md` (required), `.prz/<slug>/grill.md` (optional).
   Output: `.prz/<slug>/review.md`. The slug is kebab-case; `repo` is reserved.
-- Conversation and generated markdown are in English.
+- Talk to the user in the language they write in. Generated markdown is in
+  English.
 - Reference the plan's and grill's IDs (`D-n`, `AC-n`, `T-n`).
 
 ## Workflow
 
 ### 1. Load the context
+
+If this conversation wrote the implementation, recommend running the review in
+a new session or a subagent with clean context: an author tends to confirm
+their own work. Continue here only if the user prefers it, and say so in the
+report.
 
 1. If no slug was given, list the existing `.prz/*/` folders and ask which to
    review.
@@ -29,7 +35,11 @@ Decide whether an implementation is ready, and prove it.
 
 - Committed changes against the base branch:
   `git diff <base>...HEAD` (base is usually `main`; confirm if unsure).
+- If the work was committed directly on the base branch, that diff is empty.
+  Find the commit before the work started in `git log`, confirm it with the
+  user and use `git diff <commit>..HEAD`.
 - Uncommitted changes: `git diff HEAD` and `git status --short`.
+- If there are no changes at all, stop and say so; do not write a verdict.
 - Read the changed files, not just the diff, when context matters.
 
 ### 3. Run the checks

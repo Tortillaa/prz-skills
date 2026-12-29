@@ -13,7 +13,8 @@ implementation plan.
 
 - Input: `.prz/<slug>/grill.md` (optional). Output: `.prz/<slug>/plan.md`.
   The slug is kebab-case; `repo` is reserved.
-- Conversation and generated markdown are in English.
+- Talk to the user in the language they write in. Generated markdown is in
+  English.
 - Tasks get IDs `T-n` and reference the grill's `D-n` and `AC-n`. Without a
   grill, define the acceptance criteria (`AC-n`) in the plan itself.
 

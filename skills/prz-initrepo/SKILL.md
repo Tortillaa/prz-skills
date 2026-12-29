@@ -13,7 +13,8 @@ as a plan, and optionally scaffold it.
 
 - Output file: `.prz/repo/plan.md` in the target project (`repo` is a reserved
   slug in `.prz/`).
-- Conversation and generated markdown are in English.
+- Talk to the user in the language they write in. Generated markdown is in
+  English.
 - Decisions get stable IDs (`D-1`, `D-2`, ...).
 
 ## Workflow
