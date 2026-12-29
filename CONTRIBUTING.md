@@ -21,7 +21,8 @@ when `SKILL.md` points to them. Write with that progressive loading in mind.
    - `scripts/` for deterministic work better done by code than by the model.
    - `assets/` for templates, boilerplate or files copied into outputs.
 5. Add a row to the Skills table in `README.md`.
-6. Validate: `python scripts/validate-skills.py`.
+6. Validate: `python scripts/validate-skills.py`. GitHub runs the same
+   check on every pull request and on every push to `main`.
 7. Install it and try it on a real task. To test it inside a single project
    without installing it globally, use `-Project` / `--project`:
 
